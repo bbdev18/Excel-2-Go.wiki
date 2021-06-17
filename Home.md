@@ -3,3 +3,15 @@ Welcome to the Excel-2-Go wiki!
 Filter data in excel like in google sheet regarding freq
 
 Sort out file names with, moving Mr, rearrange
+
+![image](https://user-images.githubusercontent.com/63326895/122361647-bcb4c500-cf57-11eb-9aa2-ee8f5bfc5866.png)
+
+https://www.ablebits.com/office-addins-blog/2016/04/21/get-list-unique-values-excel/
+https://www.ablebits.com/office-addins-blog/2017/10/25/excel-if-cell-contains-count-sum/
+
+
+Extract distinct values from a column with Excel's Advanced Filter:
+Switch to the Data tab > Sort & Filter group, and click the Advanced button:
+
+
+
