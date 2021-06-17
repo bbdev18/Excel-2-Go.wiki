@@ -1,6 +1,6 @@
 Welcome to the Excel-2-Go wiki!
 
-Filter data in excel like in google sheet regarding freq
+# Filter data in excel like in google sheet regarding freq
 
 Sort out file names with, moving Mr, rearrange
 
@@ -12,6 +12,13 @@ https://www.ablebits.com/office-addins-blog/2017/10/25/excel-if-cell-contains-co
 
 Extract distinct values from a column with Excel's Advanced Filter:
 Switch to the Data tab > Sort & Filter group, and click the Advanced button:
+
+# String Manipulation
+
+![image](https://user-images.githubusercontent.com/63326895/122363118-fd610e00-cf58-11eb-8f50-af7d365f002a.png)
+
+![image](https://user-images.githubusercontent.com/63326895/122363170-094cd000-cf59-11eb-93b2-36c0471a5d9d.png)
+
 
 
 
