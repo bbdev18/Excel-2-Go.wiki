@@ -2,6 +2,13 @@ Welcome to the Excel-2-Go wiki!
 
 # Filter data from zoom poll feedback -> do in Python too
 
+# Extract Unique Fields From A List
+
+https://www.listendata.com/2013/05/excel-3-ways-to-extract-unique-values.html
+
+![image](https://user-images.githubusercontent.com/63326895/126136908-de499a9b-beef-4ac3-aa82-f75413b56cb4.png)
+
+
 # Filter data in excel like in google sheet regarding freq
 
 Sort out file names with, moving Mr, rearrange
